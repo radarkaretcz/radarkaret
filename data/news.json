@@ -14,6 +14,20 @@
     "pipeline_version": 6
   },
   {
+    "game": "Yu-Gi-Oh!",
+    "category": "yugioh",
+    "title": "YCS Bologna 2026 Standings & Pairings",
+    "title_original": "YCS Bologna 2026 Standings & Pairings",
+    "summary": "Nová informace z oficiálního webu Yu-Gi-Oh!. Podrobnosti najdete v původním článku.",
+    "summary_original": "YCS Bologna 2026 Main Event takes place on 5 – 6 December. Standings and pairings will be posted below as the event progresses after each round. The same will be the case for GENESYS! If you have any questions or concerns about your name being displayed on the below list, please feel free to contact us here . For previous rounds, please scroll to the bottom of the data sheet and pick the tab you’d like to view.",
+    "image": "https://www.yugioh-card.com/eu/wp-content/uploads/2023/09/YCS_NEWS-POST_2023.webp",
+    "url": "https://www.yugioh-card.com/eu/ycs-bologna-2026-standings-pairings",
+    "published": "2026-12-06T12:04:19+00:00",
+    "date": "06.12.2026",
+    "source_type": "official",
+    "pipeline_version": 6
+  },
+  {
     "game": "One Piece",
     "category": "onepiece",
     "title": "Heroines Battle Vol.2",
@@ -820,20 +834,6 @@
     "summary_original": "Get ready for Max Battles and raids galore with the Pokémon GO Into the Wild event taking place November 9, at 10:00 a.m. to November 13, 2026, at 8:00 p.m. local time . During this event, Dynamax Regidrago makes its Pokémon GO debut in five-star Max Battles and Dynamax Meltan will make its debut in GO Pass: Into the Wild. Make the most of everything the event has to offer with event bonuses focused on helping you complete as many raids as possible. From November 9 to 13, the daily Remote Raid limit will increase to 30, offering plenty of opportunities to battle and catch powerful Pokémon. From November 14 to 15, there will be no daily limit on Remote Raids. Trainers who use a Coin Bag during the event may encounter Shiny Gimmighoul. Mark your calendar for epic Max Battles taking place every day of the event. Ralts will appear in one-star Max Battles and Machop will appear in two-star Max Battles. Five-star Max Battle Pokémon will appear in hour-long Max Battles from 6:00 p.m. to 7:00 p.m. local time on the following days. Max Battles aren’t the only opportunity to bring home powerful Pokémon. Raids will take place every day of the event, with Crowned Sword Zacian and Crowned Shiel",
     "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/pokemon-go/2026/11/09/pokemon-go-169.png",
     "url": "https://www.pokemon.com/us/news/dynamax-regidrago-and-dynamax-meltan-debut-in-pokemon-go-into-the-wild-event",
-    "published": "2026-11-09T00:00:00+00:00",
-    "date": "09.11.2026",
-    "source_type": "official",
-    "pipeline_version": 6
-  },
-  {
-    "game": "Magic",
-    "category": "magic",
-    "title": "Design Files: Fifth Dawn, Part 2",
-    "title_original": "Design Files: Fifth Dawn, Part 2",
-    "summary": "Nová informace z oficiálního webu Magic. Podrobnosti najdete v původním článku.",
-    "summary_original": "Last week , I started my \"Design Files\" series for Fifth Dawn , where I show the complete design as handed off from design for development (this set happened long before our current exploratory design, vision design, set design, and play design model). I ended last column with black, so today, we pick up with red. CR1 Speedy Tim o2oR Creature — Wizard 1/1 Haste T: CARDNAME deals 1 damage to target creature or player. This card became Vulshok Sorcerer . Wizard became Human Shaman, and the mana cost changed from to . CR2 Cageflinger o3oRoR Creature — Giant 3/3 Sacrifice an artifact: Target creature can't block this turn. This became Krark-Clan Ogre . It changed from a Giant to an Ogre and had added to its activation cost. CR3 Ornery Goblin o2oR Creature — Goblin Warrior 2/2 First strike CARDNAME cannot be equipped. This became Goblin Brawler . Other than the name, nothing changed. The drawback allowed us to push the power level of the card. CR4 Scrye Fire o2oR Instant CARDNAME deals 2 damage to target creature or player. Scrye 2 (Look at the top two cards of your library. Put the cards back in any order on top and/or on bottom of your library.) This became Magma Jet . It was moved to",
-    "image": "https://images.ctfassets.net/s5n2t79q9icq/4Jrlxh9d4LpQt6wOmK8TBl/c86b092f47e83ca404bfa4b34c92bf6e/75386_Cosmic_Larva_Jeff_Easley.webp",
-    "url": "https://magic.wizards.com/en/news/making-magic/design-files-fifth-dawn-part-2",
     "published": "2026-11-09T00:00:00+00:00",
     "date": "09.11.2026",
     "source_type": "official",

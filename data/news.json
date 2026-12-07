@@ -14,6 +14,34 @@
     "pipeline_version": 6
   },
   {
+    "game": "Pokémon",
+    "category": "pokemon",
+    "title": "Registration for the 2027 Europe International Championships Opens Soon",
+    "title_original": "Registration for the 2027 Europe International Championships Opens Soon",
+    "summary": "Nová informace z oficiálního webu Pokémon. Podrobnosti najdete v původním článku.",
+    "summary_original": "The 2027 Championship Series is heating up! Registration for the second International Championships event of the season—the 2027 Europe International Championships or EUIC—opens soon. This season’s EUIC will take place February 19 to 21, 2027 , once again returning to ExCel London in London, England. Competitors will vie for a suite of incredible prizes, including a significant number of Championship Points that help determine who will earn an invitation to the 2027 Pokémon World Championships in Singapore. Competitors can register to compete in the Pokémon VGC, the Pokémon TCG, and Pokémon GO. Competitor registration will be available through the competitor registration portal in two waves at the dates and times listed below. All registered competitors will receive a welcome kit packed with Pokémon goodies, including a cap, a playmat, card sleeves, a deck box, a pin, an EUIC-stamped promo card, and more. Welcome kits are available while supplies last, and contents may vary based on availability. Pokémon GO competitors will also need to prepare a team for the 2027 EUIC limited meta. Electric-, Ice-, Poison-, Rock-, and Dark-type Pokémon are allowed, as well as Pokémon that can Mega",
+    "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/play-pokemon/championship/2027/2027-euic/2027-euic-169.png",
+    "url": "https://www.pokemon.com/us/news/registration-for-the-2027-europe-international-championships-opens-soon",
+    "published": "2026-12-07T00:00:00+00:00",
+    "date": "07.12.2026",
+    "source_type": "official",
+    "pipeline_version": 6
+  },
+  {
+    "game": "Magic",
+    "category": "magic",
+    "title": "The State of Design 2026, Part 1",
+    "title_original": "The State of Design 2026, Part 1",
+    "summary": "Nová informace z oficiálního webu Magic. Podrobnosti najdete v původním článku.",
+    "summary_original": "I became the head designer of Magic in 2003. In 2005, when the first block I led (the original Ravnica block) came out, I started writing a yearly article looking back at the previous year of Magic releases with a critical eye, examining what did and didn't work. I modeled the article after the US president's State of the Union address. In the past, I did the \"State of Design\" articles in August, as that previously fell around Standard rotation. Because we moved rotation to the end of the year, I moved back my \"State of Design\" articles to match. This means there's a bit more to talk about this year, which is why this is my first two-part \"State of Design\" article. As always, I will start by looking back at the whole year, examining the overall highlights and lessons learned. I will then talk about each booster release with new content, examining the highlights and lessons learned from each set. There's a lot of great design work done outside of our regular booster releases, but I use this article to focus on the core tentpole releases. As always, this piece is more about big-picture design topics, not individual card-by-card designs. This two-part article series will cover Edge of",
+    "image": "https://images.ctfassets.net/s5n2t79q9icq/2DfkLhL0g2Mc8yPoYZ7QTd/77b3fea7155363f52d34bad8a8c574bf/EOE_Galactic_Wayfarer_1920x1080.webp",
+    "url": "https://magic.wizards.com/en/news/making-magic/state-of-design-2026-part-1",
+    "published": "2026-12-07T00:00:00+00:00",
+    "date": "07.12.2026",
+    "source_type": "official",
+    "pipeline_version": 6
+  },
+  {
     "game": "Yu-Gi-Oh!",
     "category": "yugioh",
     "title": "YCS Bologna 2026 Standings & Pairings",
@@ -808,34 +836,6 @@
     "url": "https://www.pokemon.com/us/news/pokemon-happy-meals-return-to-mcdonalds-in-the-us",
     "published": "2026-11-10T00:00:00+00:00",
     "date": "10.11.2026",
-    "source_type": "official",
-    "pipeline_version": 6
-  },
-  {
-    "game": "Pokémon",
-    "category": "pokemon",
-    "title": "Pokémon Club Is Expanding to Boys & Girls Clubs of America",
-    "title_original": "Pokémon Club Is Expanding to Boys & Girls Clubs of America",
-    "summary": "Nová informace z oficiálního webu Pokémon. Podrobnosti najdete v původním článku.",
-    "summary_original": "The Pokémon Club program—which previously was only available in the US and Canada through the American Library Association (ALA) and the International Society for Transforming Education (ISTE)—is now expanding its programming through a new and exciting partnership with Boys & Girls Clubs of America (BGCA) . Pokémon Club is an engaging and enriching program that helps kids develop foundational life skills by playing the Pokémon Trading Card Game and partaking in a variety of Pokémon-themed activities. This program offers an inclusive, welcoming space for young people to develop their strategic thinking and social-emotional skills while forming lasting friendships with fellow Pokémon fans. If you’re a BGCA Club leader interested in learning more about how to host this exciting program at your Boys & Girls Club, check out the BGCA website for more information on how to get started. BGCA Club leaders can now host this fun and engaging program at their local Boys & Girls Club.",
-    "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/play-pokemon/tiles/pokemon-club/2026/boys-girls-clubs-of-america/pokemon-club-169-us.png",
-    "url": "https://www.pokemon.com/us/news/pokemon-club-is-expanding-to-boys-girls-clubs-of-america",
-    "published": "2026-11-10T00:00:00+00:00",
-    "date": "10.11.2026",
-    "source_type": "official",
-    "pipeline_version": 6
-  },
-  {
-    "game": "Pokémon",
-    "category": "pokemon",
-    "title": "Dynamax Regidrago and Dynamax Meltan Debut in Pokémon GO Into the Wild Event",
-    "title_original": "Dynamax Regidrago and Dynamax Meltan Debut in Pokémon GO Into the Wild Event",
-    "summary": "Nová informace z oficiálního webu Pokémon. Podrobnosti najdete v původním článku.",
-    "summary_original": "Get ready for Max Battles and raids galore with the Pokémon GO Into the Wild event taking place November 9, at 10:00 a.m. to November 13, 2026, at 8:00 p.m. local time . During this event, Dynamax Regidrago makes its Pokémon GO debut in five-star Max Battles and Dynamax Meltan will make its debut in GO Pass: Into the Wild. Make the most of everything the event has to offer with event bonuses focused on helping you complete as many raids as possible. From November 9 to 13, the daily Remote Raid limit will increase to 30, offering plenty of opportunities to battle and catch powerful Pokémon. From November 14 to 15, there will be no daily limit on Remote Raids. Trainers who use a Coin Bag during the event may encounter Shiny Gimmighoul. Mark your calendar for epic Max Battles taking place every day of the event. Ralts will appear in one-star Max Battles and Machop will appear in two-star Max Battles. Five-star Max Battle Pokémon will appear in hour-long Max Battles from 6:00 p.m. to 7:00 p.m. local time on the following days. Max Battles aren’t the only opportunity to bring home powerful Pokémon. Raids will take place every day of the event, with Crowned Sword Zacian and Crowned Shiel",
-    "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/pokemon-go/2026/11/09/pokemon-go-169.png",
-    "url": "https://www.pokemon.com/us/news/dynamax-regidrago-and-dynamax-meltan-debut-in-pokemon-go-into-the-wild-event",
-    "published": "2026-11-09T00:00:00+00:00",
-    "date": "09.11.2026",
     "source_type": "official",
     "pipeline_version": 6
   }

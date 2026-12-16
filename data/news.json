@@ -84,6 +84,20 @@
     "pipeline_version": 6
   },
   {
+    "game": "Magic",
+    "category": "magic",
+    "title": "MTG Arena Announcements – December 14, 2026",
+    "title_original": "MTG Arena Announcements – December 14, 2026",
+    "summary": "Nová informace z oficiálního webu Magic. Podrobnosti najdete v původním článku.",
+    "summary_original": "The winter sale is here! From tomorrow until January 1, the MTG Arena Store will be refreshed with special holiday items and bundles, plus limited-time deals on all kinds of MTG Arena goodies. We won't spoil any of the surprises here, so be sure to check the Store tomorrow! An updated wave of powerful Standard decks is available in the MTG Arena Store until January 12! Keep reading to see the full decklists. A new Arena Direct will be held from December 18–20 and will take you back to the dichotomous intrigue of the twin-natured plane of Lorwyn-Shadowmoor! Battle against other players in Best-of-One matches of Lorwyn Eclipsed Sealed, and you may come away with some prizes to go with your tales of triumph. Win three to five matches to earn gems and MTG Arena packs. Win six or more matches to earn Lorwyn Eclipsed Play Booster boxes, while supplies last! More details are available from the event page and the full Arena Direct terms and conditions . A new edition of Arena Powered Cube kicked off last week! Arena Powered Cube gives you the opportunity to draft from a carefully curated pool of 540 cards, including some of the most legendary and powerful cards from Magic 's history. Assem",
+    "image": "https://images.ctfassets.net/s5n2t79q9icq/1qqHUJ9cKYenQosEqhXIPD/968f0dfadd6c9b3841beb7a93058e210/en_articles_archive_magic-digital_mtg-arena-announcements-september-14-2022-meta-image.jpeg",
+    "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-december-14-2026",
+    "published": "2026-12-14T00:00:00+00:00",
+    "date": "14.12.2026",
+    "source_type": "official",
+    "pipeline_version": 6
+  },
+  {
     "game": "Pokémon",
     "category": "pokemon",
     "title": "Delibird’s Gift Swap Event Delivers Festive Fun in Pokémon Pokopia",
@@ -822,20 +836,6 @@
     "url": "https://magic.wizards.com/en/news/announcements/secret-lair-my-arrakis-my-superdrop",
     "published": "2026-11-18T00:00:00+00:00",
     "date": "18.11.2026",
-    "source_type": "official",
-    "pipeline_version": 6
-  },
-  {
-    "game": "Pokémon",
-    "category": "pokemon",
-    "title": "Steel Yourself for Pawniard for the Pokémon GO November Community Day",
-    "title_original": "Steel Yourself for Pawniard for the Pokémon GO November Community Day",
-    "summary": "Nová informace z oficiálního webu Pokémon. Podrobnosti najdete v původním článku.",
-    "summary_original": "Prepare for a Pawniard invasion during the Pokémon GO November 2026 Community Day. On Saturday, November 21, 2026, from 2:00 to 5:00 p.m. local time , Pawniard will be appearing more frequently in the wild. If you catch enough, you just might find a Shiny Pawniard or a Pawniard with a Special Background. Plus, for a limited time, you can evolve Bisharp into Kingambit after defeating just one Dark- or Steel-type Raid Boss with Bisharp as your Buddy. Evolve Bisharp during the event or up to four hours afterward to get a Kingambit that knows the Charged Attack Kowtow Cleave. It wouldn’t be a Community Day without special event bonuses. These event bonuses are basically a steel . Take on November Community Day – themed Field Research tasks to earn rewards including Stardust, Ultra Balls, additional encounters with Pawniard, and more. Most of these tasks are focused on catching Pawniard, so be sure to stock up on Poké Balls. Community Day Special Research is also available for US$1.99 (or the equivalent pricing tier in your local currency). Complete this research to earn the following rewards. The Dark- and Steel-type is looking sharp as it makes its Community Day debut.",
-    "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/pokemon-go/2026/11/17/pokemon-go-169.png",
-    "url": "https://www.pokemon.com/us/news/steel-yourself-for-pawniard-for-the-pokemon-go-november-community-day",
-    "published": "2026-11-17T00:00:00+00:00",
-    "date": "17.11.2026",
     "source_type": "official",
     "pipeline_version": 6
   }

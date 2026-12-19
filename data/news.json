@@ -58,6 +58,20 @@
   {
     "game": "Pokémon",
     "category": "pokemon",
+    "title": "Compete in the 2027 Global Challenge III Online Competition",
+    "title_original": "Compete in the 2027 Global Challenge III Online Competition",
+    "summary": "Nová informace z oficiálního webu Pokémon. Podrobnosti najdete v původním článku.",
+    "summary_original": "Get ready for another chance to prove your battling skills and earn prizes in the 2027 Global Challenge III. Global Challenge events award Championship Points toward both Ace Trainer status (which awards a special promo card at the end of the season) and an invitation to the Pokémon World Championships. You can also earn other rewards for participating. Registration runs from Thursday, December 17, 2026, at 6:00 p.m. PST to Sunday, December 27, 2026, at 5:59 p.m. PST . You may join this tournament even after it has already begun. Battle Teams must be registered during sign-up. To enter this competition in your Pokémon Champions game, go to Battle, then Online Competitions, and then select this competition. The competition runs from Thursday, December 24, 2026, at 6:00 p.m. PST to Sunday, December 27, 2026, at 5:59 p.m. PST . This competition will follow Regulation Set M-D and will be comprised of Double Battles. For the full list of eligible Pokémon, ranking announcements, regulations, and other details, please refer to the in-game news. All participants who finish three or more matches with a win or loss during the event period will be eligible to receive a Sneasler via in-game di",
+    "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/video-games/tiles/pokemon-champions/2026/12/17/pokemon-champions-169-en.png",
+    "url": "https://www.pokemon.com/us/news/compete-in-the-2027-global-challenge-iii-online-competition",
+    "published": "2026-12-17T00:00:00+00:00",
+    "date": "17.12.2026",
+    "source_type": "official",
+    "pipeline_version": 6
+  },
+  {
+    "game": "Pokémon",
+    "category": "pokemon",
     "title": "New Pokémon League Kits Are Coming to Play! Pokémon Stores in January 2027",
     "title_original": "New Pokémon League Kits Are Coming to Play! Pokémon Stores in January 2027",
     "summary": "Nová informace z oficiálního webu Pokémon. Podrobnosti najdete v původním článku.",
@@ -821,20 +835,6 @@
     "image": "https://www.yugioh-card.com/eu/wp-content/uploads/2026/08/OTS-STORE-BANNER.webp",
     "url": "https://www.yugioh-card.com/eu/ots-bonus-promotion",
     "published": "2026-11-19T09:59:35+00:00",
-    "date": "19.11.2026",
-    "source_type": "official",
-    "pipeline_version": 6
-  },
-  {
-    "game": "Pokémon",
-    "category": "pokemon",
-    "title": "How to Watch the 2027 Pokémon Latin America International Championships",
-    "title_original": "How to Watch the 2027 Pokémon Latin America International Championships",
-    "summary": "Nová informace z oficiálního webu Pokémon. Podrobnosti najdete v původním článku.",
-    "summary_original": "The 2027 Pokémon Latin America International Championships (LAIC) begins on November 20, 2026, live from São Paulo, Brazil, kicking off a weekend of action-packed battles in the Pokémon Video Game Championships (VGC), Pokémon Trading Card Game, and Pokémon GO. Join the fun by tuning in on our LAIC Broadcast Hub , Twitch , or the Play! Pokémon YouTube channel during the event. The livestream starts at 4:00 a.m. PST each day and will be rebroadcast almost immediately afterward on Twitch for our global community members. By tuning in at home, you’ll get to witness thrilling competitions as Trainers showcase their abilities on this multinational stage. Plus, you’ll have an opportunity to earn awesome in-game rewards just by tuning in to the Twitch livestream. Is this your first time watching an International Championships stream? Get ready—you’re about to have a ton of fun. There are three days of intense Pokémon VGC, Pokémon TCG, and Pokémon GO competition ahead. Exciting battles are all you really need to enjoy competitive Pokémon, but there are also plenty of ways to enhance your broadcast experience, whether you’re a seasoned viewer or someone tuning in for the first time. Let’s di",
-    "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/play-pokemon/championship/2027/2027-laic/how-to-watch/2027-laic-169.png",
-    "url": "https://www.pokemon.com/us/news/how-to-watch-the-2027-pokemon-latin-america-international-championships",
-    "published": "2026-11-19T00:00:00+00:00",
     "date": "19.11.2026",
     "source_type": "official",
     "pipeline_version": 6

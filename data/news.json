@@ -14,6 +14,34 @@
     "pipeline_version": 6
   },
   {
+    "game": "Magic",
+    "category": "magic",
+    "title": "MTG Arena Ranked Season Details",
+    "title_original": "MTG Arena Ranked Season Details",
+    "summary": "Nová informace z oficiálního webu Magic. Podrobnosti najdete v původním článku.",
+    "summary_original": "The January 2027 ranked season begins December 31, 2026, at 12:05 p.m. PST (20:05 UTC) and ends on January 31, 2027, at 12:00 p.m. PST (20:00 UTC). Top 250 Mythic-ranked players in Constructed or Limited at the end of a season will be eligible to compete in the next month's Qualifier Weekend . Check out our hub for decklists from recent Premier Play events ! Players will receive their rewards for the January 2027 season at the start of the February 2027 ranked season (12:05 p.m. PST on January 31, 2027). You must have played at least one ranked game in the respective format to receive seasonal rewards. Card styles are cosmetic options only; they do not add any cards to a player's collection. There is no benefit to acquiring a card style more than once. If you achieve Gold Tier or higher in both Limited and Constructed, you will only receive one copy of the card style. Players who finish in the Top 250 of Mythic Tier competitors will qualify to participate in the Qualifier Weekend . Matches that are finished prior to 12:00 p.m. PST on the final day of the current season will count toward final season ranking for that month, which determines invitations to the next month's Qualifier",
+    "image": "https://images.ctfassets.net/s5n2t79q9icq/1zpLSUs3lRATxpi7PKtzS0/0bcd47bbd810f4801106358669122a5b/1920x1080-Ranked-Play-Logo-Blue.jpg",
+    "url": "https://magic.wizards.com/en/news/mtg-arena/ranked-season",
+    "published": "2026-12-31T00:00:00+00:00",
+    "date": "31.12.2026",
+    "source_type": "official",
+    "pipeline_version": 6
+  },
+  {
+    "game": "Pokémon",
+    "category": "pokemon",
+    "title": "Get New Year’s Gifts in Pokémon Trading Card Game Live",
+    "title_original": "Get New Year’s Gifts in Pokémon Trading Card Game Live",
+    "summary": "Nová informace z oficiálního webu Pokémon. Podrobnosti najdete v původním článku.",
+    "summary_original": "Are you setting a Pokémon Trading Card Game–themed new year’s resolution, Trainers? There’s no better place to start than battling in Pokémon TCG Live . Log in during the New Year 2027 event from December 31, 2026, at 9:00 a.m. PST to February 4, 2027, at 9:00 a.m. PST to earn stylish in-game cosmetics alongside in-game currencies to keep building up your collection. When you log in during Pokémon TCG Live’s New Year 2027 event, you will be greeted with the gift of a New Year 2027 deck accessory set featuring a deck box and sleeves, a New Year 2027–themed hat for your avatar, 1,000 Trainer Points, and 500 Trade Credits. In the store, you’ll find a New Year 2027–themed top to match your hat and a full deck-accessory set featuring the always adorable (and bouncy) Igglybuff ! Once you’re set with your New Year 2027 goodies, it’s time to battle. As you participate in Build & Battle events, you’ll complete additional Battle Pass tasks for even more experience. Build & Battle events will first feature Mega Evolution—Delta Reign from December 31, 2026, to January 21, 2027 . After that, Pokémon TCG Live Build & Battle events will switch over to Mega Evolution until February 4, 2027, with t",
+    "image": "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_auto/v1/live/pcom-cms/static-assets/cms3/us/img/trading-card-game/tiles/tcgl/2026/12/31/tcgl-169-en.png",
+    "url": "https://www.pokemon.com/us/news/get-new-years-gifts-in-pokemon-trading-card-game-live",
+    "published": "2026-12-31T00:00:00+00:00",
+    "date": "31.12.2026",
+    "source_type": "official",
+    "pipeline_version": 6
+  },
+  {
     "game": "Pokémon",
     "category": "pokemon",
     "title": "Don’t Miss Out on These Popular 2026 Pokémon Center Releases",
@@ -658,20 +686,6 @@
     "pipeline_version": 6
   },
   {
-    "game": "Magic",
-    "category": "magic",
-    "title": "MTG Arena Ranked Season Details",
-    "title_original": "MTG Arena Ranked Season Details",
-    "summary": "Nová informace z oficiálního webu Magic. Podrobnosti najdete v původním článku.",
-    "summary_original": "The December 2026 ranked season begins November 30, 2026, at 12:05 p.m. PT (20:05 UTC) and ends on December 31, 2026, at 12:00 p.m. PT (20:00 UTC). Top 250 Mythic-ranked players in Constructed or Limited at the end of a season will be eligible to compete in the next month's Qualifier Weekend . Check out our hub for decklists from recent Premier Play events ! Players will receive their rewards for the December 2026 season at the start of the January 2027 ranked season (12:05 p.m. PT on December 31). You must have played at least one ranked game in the respective format to receive seasonal rewards. Card styles are cosmetic options only; they do not add any cards to a player's collection. There is no benefit to acquiring a card style more than once. If you achieve Gold Tier or higher in both Limited and Constructed, you will only receive one copy of the card style. Players who finish in the Top 250 of Mythic Tier competitors will qualify to participate in the Qualifier Weekend . Matches that are finished prior to 12 p.m. PT on the final day of the current season will count toward final season ranking for that month, which determines invitations to the next month's Qualifier Weekend. P",
-    "image": "https://images.ctfassets.net/s5n2t79q9icq/1zpLSUs3lRATxpi7PKtzS0/0bcd47bbd810f4801106358669122a5b/1920x1080-Ranked-Play-Logo-Blue.jpg",
-    "url": "https://magic.wizards.com/en/news/mtg-arena/ranked-season",
-    "published": "2026-11-30T00:00:00+00:00",
-    "date": "30.11.2026",
-    "source_type": "official",
-    "pipeline_version": 6
-  },
-  {
     "game": "One Piece",
     "category": "onepiece",
     "title": "Banned/Restricted Cards effective from November 27, 2026",
@@ -822,20 +836,6 @@
     "url": "https://www.pokemon.com/us/news/meet-the-2027-pokemon-latin-america-international-championships-laic-winners",
     "published": "2026-11-22T00:00:00+00:00",
     "date": "22.11.2026",
-    "source_type": "official",
-    "pipeline_version": 6
-  },
-  {
-    "game": "One Piece",
-    "category": "onepiece",
-    "title": "BOOSTER PACK -THE DOMINANCE OF GOD- [OP-18]",
-    "title_original": "BOOSTER PACK -THE DOMINANCE OF GOD- [OP-18]",
-    "summary": "Nová informace z oficiálního webu One Piece. Podrobnosti najdete v původním článku.",
-    "summary_original": "The World Government's Greatest Power Has Arrived…! The 18th Booster Pack features Water Seven and the Holy Knights of God! Saint Gunko and Saint Shamrock make their ONE PIECE CARD GAME debut! Battle with powerful cards featuring special artwork! Celebrate the 4th Anniversary with these special designs! RECOMMENDED DECKS -THE DOMINANCE OF GOD- [OP-18] A ready-to-play set that includes everything you need to start playing using the official rules. It comes with a preconstructed 50-card deck, 1 Leader card, 10 DON!! cards, and 3 Basic Rule index cards, all ideal for your first game! In addition to standard Starter Decks, there are upgraded options like the Starter Deck EX and Ultimate Decks. Simply choose the Starter Deck that you like and jump into the game! Add cards from booster packs to customize and strengthen your deck. Find your own playstyle and take your game to the next level! Booster Packs contain a selection of random cards to add to your collection. Each Booster Pack includes cards of varying rarities. In addition to standard packs, there are also special edition packs like Premium Boosters and Extra Boosters. Collect your favorites to power up your deck, or simply to bu",
-    "image": "https://en.onepiece-cardgame.com/ogp.png",
-    "url": "https://en.onepiece-cardgame.com/products/op18.html",
-    "published": "2026-11-20T00:00:00+00:00",
-    "date": "20.11.2026",
     "source_type": "official",
     "pipeline_version": 6
   }
